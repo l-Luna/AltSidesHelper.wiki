@@ -64,7 +64,7 @@ Decides whether strawberries should be shown as golden berries on the chapter pa
 The image to be used for the deaths counter. (`collectables/skullBlue`, `collectables/skullRed`, `collectables/skullGold`, `collectables/skullGold`)
 
 ### ChapterPanelHeartIcon
-The sprite set to be used for the crystal heart on the chapter panel and when displaying the heart poem. Note that you **must append an additional `/` at the end of the filepath for this to register if your images are named `00, 01, etc` instead of `name00, name01, etc`.** (`collectables/heartgem/0/spin`, `collectables/heartgem/1/spin`, `collectables/heartgem/2/spin`, `collectables/leppa/AltSidesHelper/heartgem/dside` (a grey heart))
+The sprite set to be used for the crystal heart on the chapter panel and when displaying the heart poem. Note that you **must append an additional `/` at the end of the filepath for this to register if your images are named `00, 01, etc` instead of `name00, name01, etc`.** `collectables/heartgem/0/spin`, `collectables/heartgem/1/spin`, `collectables/heartgem/2/spin`, `collectables/leppa/AltSidesHelper/heartgem/dside` (a grey heart)
 
 ### JournalHeartIcon
 The texture to be used for the crystal heart in the journal, in the Journal atlas. Also used for the file select screen. (`heartgem0`, `heartgem1`, `heartgem2`, `leppa/AltSidesHelper/heartgemD`)

@@ -2,8 +2,8 @@ Here's the full list of attributes that can be set in the A-Side meta, for each 
 
 ## Table of Contents
 *   [Meta](#meta)
-    * [Preset](#preset)
     * [Map](#map)
+    * [Preset](#preset)
     * [OverrideVanillaSideData](#overridevanillasidedata)
     * [OverrideHeartTextures](#overridevanillahearttextures)
     * [UnlockMode](#unlockmode)

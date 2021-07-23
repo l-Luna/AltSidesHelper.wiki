@@ -52,7 +52,7 @@ Decides when the alt-side should be available for selection. You may specify it 
 ## Overworld
 
 ### Icon 
-The image to be displayed on the chapter select panel banner for that side for that side. `menu/play` (backpack), `menu/remix` (cassette), `menu/rmx2` (c-side cassette), `menu/leppa/AltSidesHelper/rmx3` (d-side cassette)
+The image to be displayed on the chapter panel select banner for that side for that side. `menu/play` (backpack), `menu/remix` (cassette), `menu/rmx2` (c-side cassette), `menu/leppa/AltSidesHelper/rmx3` (d-side cassette)
 
 ### Label 
 The dialog key of text that appears when this side is selected. (A-Side is `OVERWORLD_NORMAL`, B-Side is `OVERWORLD_REMIX`, C-Side is `OVERWORLD_REMIX2`, D-Side is `leppa_AltSidesHelper_overworld_remix3`.)

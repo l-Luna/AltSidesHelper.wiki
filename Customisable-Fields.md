@@ -1,4 +1,4 @@
-Here's the full list of attributes that can be set in the A-Side meta, for each side. Attributes for more customisation (e.g. end screen music, columns in journal) are planned. Journal customisation will likely involve a level-set specific meta file for adding columns (such as for deaths). **Note that for any default directory supplied it is also possible to add your own sprites and directory to use non-vanilla sprites.**
+Here's the full list of attributes that can be set in the A-Side meta, for each side. Attributes for more customisation (e.g. end screen music, columns in journal) are planned. Journal customisation will likely involve a level-set specific meta file for adding columns (such as for deaths). **Note that for any default directory supplied it is also possible to add your own sprites and directory.**
 
 ## Table of Contents
 *   [Meta](#meta)

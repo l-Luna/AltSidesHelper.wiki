@@ -29,4 +29,6 @@ AltSideData:
 ```
 There's not much to be customised here. `IsAltSide` should be set to true for any map that is an alt-side, so that it can be hidden from the overworld. `For` should be set to the ID (path minus `.bin`) for the A-Side, so that AltSidesHelper can find it's customizations.
 
-The field `CopyEndScreenData` can also be set, and defaults to `true`. When on, the alt-side will use the end screen of the A-Side when completed (with different text). If this is disabled, you can set it separately in the `{map name}.meta.yaml` like normal.
+The field `CopyEndScreenData` can be set, and defaults to `true`. When on, the alt-side will use the end screen of the A-Side when completed (with different text). If this is disabled, you can set it separately in the `{map name}.meta.yaml` like normal.
+
+`CopyTitle` can be set, and defaults to `true`. When on, the alt-side will use the title of the A-Side. If this is disabled, you will need to set the title seperately using a language file like normal.

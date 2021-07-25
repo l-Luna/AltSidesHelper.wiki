@@ -14,8 +14,6 @@ Here's the full list of attributes that can be set in the A-Side meta, for each 
     * [DeathsIcon](#deathicon)
     * [ChapterPanelHeartIcon](#chapterpanelhearticon)
     * [JournalHeartIcon](#journalhearticon)
-    * [AddCassetteIcon](#addcassetteicon)
-    * [JournalCassetteIcon](#journalcassetteicon)
 *   [In-Game](#in-game)
     * [HeartColour](#heartcolour)
     * [InWorldHeartIcon](#inworldhearticon)
@@ -73,12 +71,6 @@ The sprite set to be used for the crystal heart on the chapter panel and when di
 
 ### JournalHeartIcon
 The texture to be used for the crystal heart in the journal, in the Journal atlas. Also used for the file select screen. `heartgem0`, `heartgem1`, `heartgem2`, `leppa/AltSidesHelper/heartgemD`
-
-### AddCassetteIcon
-For alt-sides unlocked by custom cassettes. Enabling this option will add the icon specified in `JournalCassetteIcon` to both the journal entry for the A-Side and the file select screen. `false` by default.
-
-### JournalCassetteIcon
-For alt-sides unlocked by custom cassettes. A texture in the journal atlas. `cassette`, `cassette`, `cassette`, `leppa/AltSidesHelper/cassetteD`.
 
 ## In-Game
 

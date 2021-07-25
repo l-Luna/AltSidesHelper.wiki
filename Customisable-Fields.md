@@ -14,6 +14,8 @@ Here's the full list of attributes that can be set in the A-Side meta, for each 
     * [DeathsIcon](#deathicon)
     * [ChapterPanelHeartIcon](#chapterpanelhearticon)
     * [JournalHeartIcon](#journalhearticon)
+    * [AddCassetteIcon](#addcassetteicon)
+    * [JournalCassetteIcon](#journalcassetteicon)
 *   [In-Game](#in-game)
     * [HeartColour](#heartcolour)
     * [InWorldHeartIcon](#inworldhearticon)
@@ -58,19 +60,25 @@ Decides when the alt-side should be available for selection. You may specify it 
 The image to be displayed on the chapter panel select banner for that side for that side. `menu/play` (backpack), `menu/remix` (cassette), `menu/rmx2` (c-side cassette), `menu/leppa/AltSidesHelper/rmx3` (d-side cassette)
 
 ### Label 
-The dialog key of text that appears when this side is selected. (A-Side is `OVERWORLD_NORMAL`, B-Side is `OVERWORLD_REMIX`, C-Side is `OVERWORLD_REMIX2`, D-Side is `leppa_AltSidesHelper_overworld_remix3`.)
+The dialog key of text that appears when this side is selected. A-Side is `OVERWORLD_NORMAL`, B-Side is `OVERWORLD_REMIX`, C-Side is `OVERWORLD_REMIX2`, D-Side is `leppa_AltSidesHelper_overworld_remix3`.
 
 ### ShowBerriesAsGolden 
 Decides whether strawberries should be shown as golden berries on the chapter panel, like in a vanilla B/C-Side. `false` by default, but you will want to set this for any side that has no red berries.
 
 ### DeathsIcon
-The image to be used for the deaths counter. (`collectables/skullBlue`, `collectables/skullRed`, `collectables/skullGold`, `collectables/skullGold`)
+The image to be used for the deaths counter. `collectables/skullBlue`, `collectables/skullRed`, `collectables/skullGold`, `collectables/skullGold`
 
 ### ChapterPanelHeartIcon
 The sprite set to be used for the crystal heart on the chapter panel and when displaying the heart poem. Note that you **must append an additional `/` at the end of the filepath for this to register if your images are named `00, 01, etc` instead of `name00, name01, etc`.** `collectables/heartgem/0/spin`, `collectables/heartgem/1/spin`, `collectables/heartgem/2/spin`, `collectables/leppa/AltSidesHelper/heartgem/dside` (a grey heart)
 
 ### JournalHeartIcon
-The texture to be used for the crystal heart in the journal, in the Journal atlas. Also used for the file select screen. (`heartgem0`, `heartgem1`, `heartgem2`, `leppa/AltSidesHelper/heartgemD`)
+The texture to be used for the crystal heart in the journal, in the Journal atlas. Also used for the file select screen. `heartgem0`, `heartgem1`, `heartgem2`, `leppa/AltSidesHelper/heartgemD`
+
+### AddCassetteIcon
+For alt-sides unlocked by custom cassettes. Enabling this option will add the icon specified in `JournalCassetteIcon` to both the journal entry for the A-Side and the file select screen. `false` by default.
+
+### JournalCassetteIcon
+For alt-sides unlocked by custom cassettes. A texture in the journal atlas. `cassette`, `cassette`, `cassette`, `leppa/AltSidesHelper/cassetteD`.
 
 ## In-Game
 

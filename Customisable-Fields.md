@@ -25,6 +25,9 @@ Here's the full list of attributes that can be set in the A-Side meta, for each 
     * [CassetteNeededForFullClear](#cassetteneededforfullclear)
     * [HeartNeededForFullClear](#heartneededforfullclear)
     * [EndScreenClearTitle](#endscreencleartitle)
+*   [Experimental](#experimental)
+    * [AddCassetteIcon](#addcassetteicon)
+    * [JournalCassetteIcon](#journalcassetteicon)
 
 ## Meta
 
@@ -101,3 +104,12 @@ Whether the player must collect a crystal heart to full clear. (`true`)
 
 ### EndScreenClearTitle 
 If `CanFullClear` is set to true, this dialog key will be used for the title on the end screen after a full clear. If this is unset, or set to nothing, it won't be modified. (`AREACOMPLETE_NORMAL_FULLCLEAR`, `leppa_AltSidesHelper_areacomplete_fullclear_bside`, `leppa_AltSidesHelper_areacomplete_fullclear_cside`, `leppa_AltSidesHelper_areacomplete_fullclear_dside`)
+
+## Experimental
+These options are experimental. They should be fully functional, but have not been as tested as other options and may have bugs or performance issues. Please report any you find!
+
+### AddCassetteIcon
+For alt-sides unlocked by custom cassettes. Enabling this option will add the icon specified in `JournalCassetteIcon` to both the journal entry for the A-Side and the file select screen. `false` by default.
+
+### JournalCassetteIcon
+For alt-sides unlocked by custom cassettes. A texture in the journal atlas to be added to the journal and file select screen. (`cassette`, `cassette`, `cassette`, `leppa/AltSidesHelper/cassetteD`.)
